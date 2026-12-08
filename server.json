@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.contextelite/earnings-calls",
+  "title": "Context Elite: earnings call intelligence",
+  "description": "What 5,000+ listed companies said on their earnings calls, sorted by business function.",
+  "version": "1.2.0",
+  "websiteUrl": "https://contextelite.com/developers",
+  "repository": {
+    "url": "https://github.com/contextelite/context-elite-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://contextelite.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_KEY, from https://contextelite.com/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
